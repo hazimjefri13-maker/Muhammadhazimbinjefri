@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animasi TikTok Style</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            margin-bottom: 20px;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .card-header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            animation: scaleIn 0.6s ease-out 0.2s backwards;
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .card-header p {
+            font-size: 14px;
+            opacity: 0.9;
+            animation: slideLeft 0.6s ease-out 0.4s backwards;
+        }
+
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .card-body {
+            padding: 30px 20px;
+        }
+
+        .content-item {
+            margin-bottom: 25px;
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .content-item:nth-child(1) { animation-delay: 0.6s; }
+        .content-item:nth-child(2) { animation-delay: 0.8s; }
+        .content-item:nth-child(3) { animation-delay: 1s; }
+        .content-item:nth-child(4) { animation-delay: 1.2s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-item h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .content-item p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            padding: 0 20px 30px;
+            animation: slideUp 0.6s ease-out 1.4s backwards;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            transform: scale(1);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #667eea;
+        }
+
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+
+        .emoji {
+            display: inline-block;
+            font-size: 24px;
+            margin-right: 10px;
+            animation: bounce 1s infinite;
+        }
+
+        .emoji:nth-child(2) { animation-delay: 0.1s; }
+        .emoji:nth-child(3) { animation-delay: 0.2s; }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .pulse {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(102, 126, 234, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(102, 126, 234, 0);
+            }
+        }
+
+        .divider {
+            height: 1px;
+            background: #eee;
+            margin: 20px 0;
+            animation: expandWidth 0.6s ease-out 1.3s backwards;
+        }
+
+        @keyframes expandWidth {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h1>✨ Selamat Datang! ✨</h1>
+                <p>Halaman dengan animasi TikTok style</p>
+            </div>
+
+            <div class="card-body">
+                <div class="content-item">
+                    <h3>🎬 Animasi Smooth</h3>
+                    <p>Setiap elemen muncul dengan animasi yang halus dan menarik seperti di TikTok.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="content-item">
+                    <h3>🎨 Desain Modern</h3>
+                    <p>Gradient background dan card design yang fresh dan contemporary untuk pengalaman visual terbaik.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="content-item">
+                    <h3>⚡ Interactive Effects</h3>
+                    <p>Button dengan hover effects, pulse animations, dan bounce effects yang membuat halaman lebih hidup.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="content-item">
+                    <h3>📱 Responsive Design</h3>
+                    <p>Halaman ini dapat diakses dengan baik di semua ukuran device, dari mobile hingga desktop.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn btn-primary" onclick="alert('✨ Terima kasih telah mengklik! ✨')">Klik Saya</button>
+            <button class="btn btn-secondary" onclick="location.reload()">Refresh</button>
+        </div>
+    </div>
+
+    <script>
+        // Animation effect saat page load
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🎬 Page loaded dengan animasi TikTok style!');
+        });
+
+        // Add click animation effect
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function() {
+                this.style.animation = 'none';
+                setTimeout(() => {
+                    this.style.animation = '';
+                }, 10);
+            });
+        });
+    </script>
+</body>
+</html>
